@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/osfes_umlcpp_10_static_members[1]_tests.cmake")
+  include("C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/osfes_umlcpp_10_static_members[1]_tests.cmake")
+else()
+  add_test(osfes_umlcpp_10_static_members_NOT_BUILT osfes_umlcpp_10_static_members_NOT_BUILT)
+endif()

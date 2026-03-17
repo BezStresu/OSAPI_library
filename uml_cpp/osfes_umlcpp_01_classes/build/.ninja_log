@@ -1,0 +1,13 @@
+# ninja log v5
+18	1535	7907355911234260	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	13b1828c5e74f73
+1	1910	7907355914973481	CMakeFiles/osfes_umlcpp_01_classes.dir/test/test.cpp.obj	d67247054a8e6c55
+9068	9153	7907355987435847	lib/libgtest_main.a	c5b39266526f5196
+6	1921	7907355915098339	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	7b5e58c8e6bf01e9
+10	3206	7907355927925010	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	d334191d41adcac8
+13	7384	7907355969623680	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	a5ff226d5108fdba
+7386	9061	7907355986508791	lib/libgtest.a	f11119111cfc52ae
+9062	9325	7907355989149107	lib/libgmock.a	cb10beb0e8be6c32
+9325	9406	7907355989969632	lib/libgmock_main.a	66589591150cf558
+9153	10842	7907356004288403	osfes_umlcpp_01_classes.exe	e40c0887efc71d36
+9153	10842	7907356004288403	osfes_umlcpp_01_classes[1]_tests.cmake	e40c0887efc71d36
+9153	10842	7907356004288403	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_01_classes/build/osfes_umlcpp_01_classes[1]_tests.cmake	e40c0887efc71d36

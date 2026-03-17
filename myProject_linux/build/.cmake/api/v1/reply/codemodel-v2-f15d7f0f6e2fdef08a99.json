@@ -1,0 +1,138 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "cunit",
+					"jsonFile" : "directory-cunit-Debug-d0d727d01f623639f1e4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "cunit",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "osapi",
+					"jsonFile" : "directory-osapi-Debug-d268fc8e037e2324a575.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "osapi",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "myproject_linux",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "CUnit",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "osapi",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "cunit::@bf1bff8dc4ce9f235951",
+					"jsonFile" : "target-cunit-Debug-f4186abda0f78ae246ce.json",
+					"name" : "cunit",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "myproject_linux::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-myproject_linux-Debug-dd653428c9694831f869.json",
+					"name" : "myproject_linux",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "osapi::@74339a464891f653fa80",
+					"jsonFile" : "target-osapi-Debug-89b7cb67f663126d4376.json",
+					"name" : "osapi",
+					"projectIndex" : 2
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_linux/build",
+		"source" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_linux"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

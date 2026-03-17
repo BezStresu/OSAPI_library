@@ -1,0 +1,16 @@
+# ninja log v5
+55	232	7911519712344949	cunit/CMakeFiles/cunit.dir/Sources/Framework/CUError.c.obj	feb5ac41d0ee015b
+59	342	7911519713350564	cunit/CMakeFiles/cunit.dir/Sources/Automated/Automated.c.obj	c4de5073304ebfc9
+1	513	7911519715119375	CMakeFiles/myproject_linux.dir/osapi_test/main.cpp.obj	7abe350f62f8cceb
+39	2547	7911519735378610	CMakeFiles/myproject_linux.dir/osapi_test/test_21_recursive_mutex.cpp.obj	8d790f741c233887
+10	2562	7911519735499325	CMakeFiles/myproject_linux.dir/osapi_test/test_00_thread_name.cpp.obj	883a795e4ded191e
+51	2564	7911519735458912	CMakeFiles/myproject_linux.dir/osapi_test/test_20_mutex.cpp.obj	dd5512b2028083e4
+56	241	7911520214304667	cunit/CMakeFiles/cunit.dir/Sources/Framework/MyMem.c.obj	28f9fbe058fc0fc3
+40	243	7911520214279577	cunit/CMakeFiles/cunit.dir/Sources/CI/CUnitCI.c.obj	2ce32278917fdb1a
+48	255	7911520214401114	cunit/CMakeFiles/cunit.dir/Sources/Framework/MessageHandlers.c.obj	f030ae4172b986
+44	263	7911520214496302	cunit/CMakeFiles/cunit.dir/Sources/Basic/Basic.c.obj	7fb913eaf141e77e
+52	328	7911520215142111	cunit/CMakeFiles/cunit.dir/Sources/Framework/TestDB.c.obj	438b986c61428e4e
+61	384	7911520215704529	cunit/CMakeFiles/cunit.dir/Sources/Framework/TestRun.c.obj	9294512972a83f4b
+47	245	7911520435362716	cunit/CMakeFiles/cunit.dir/Sources/Framework/Util.c.obj	d2bcfac87e14a208
+43	294	7911520435855459	cunit/CMakeFiles/cunit.dir/Sources/Console/Console.c.obj	5e47833e90c627e9
+50	1888	7911520451801376	osapi/CMakeFiles/osapi.dir/windows/osapi_windows.cpp.obj	565904d19fd759a

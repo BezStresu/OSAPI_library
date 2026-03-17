@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_00_warmup/build/osfes_umlcpp_00_warmup[1]_tests.cmake")
+  include("C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_00_warmup/build/osfes_umlcpp_00_warmup[1]_tests.cmake")
+else()
+  add_test(osfes_umlcpp_00_warmup_NOT_BUILT osfes_umlcpp_00_warmup_NOT_BUILT)
+endif()

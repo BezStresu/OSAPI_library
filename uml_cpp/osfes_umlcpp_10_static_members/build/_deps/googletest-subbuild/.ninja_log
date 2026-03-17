@@ -1,0 +1,23 @@
+# ninja log v5
+1568	1614	7907357631528561	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	a403ff2a04130e8f
+0	51	7907357615883602	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	e87a413140dc408d
+1430	1476	7907357630148663	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	1f159b823155e33d
+0	51	7907357615883602	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	e87a413140dc408d
+1523	1568	7907357631065399	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	3b883d4aacbdc001
+51	1430	7907357629680430	googletest-populate-prefix/src/main.zip	a18e786ff7e41549
+51	1430	7907357629680430	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	a18e786ff7e41549
+1430	1476	7907357630148663	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	1f159b823155e33d
+51	1430	7907357629680430	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	a18e786ff7e41549
+51	1430	7907357629680430	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/main.zip	a18e786ff7e41549
+1476	1523	7907357630613827	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	2253e16b02d5f9e
+1476	1523	7907357630613827	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	2253e16b02d5f9e
+1568	1614	7907357631528561	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	a403ff2a04130e8f
+1523	1568	7907357631065399	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	3b883d4aacbdc001
+1704	1768	7907357633052563	CMakeFiles/googletest-populate-complete	991c938bcd10588c
+1614	1660	7907357631978945	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	9d4dcc709e04467d
+1614	1660	7907357631978945	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	9d4dcc709e04467d
+1660	1704	7907357632420091	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	e8227a15f42fe837
+1660	1704	7907357632420091	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	e8227a15f42fe837
+1704	1768	7907357633052563	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	991c938bcd10588c
+1704	1768	7907357633052563	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	991c938bcd10588c
+1704	1768	7907357633052563	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	991c938bcd10588c

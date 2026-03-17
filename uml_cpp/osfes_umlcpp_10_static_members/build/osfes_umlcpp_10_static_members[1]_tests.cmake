@@ -1,0 +1,5 @@
+add_test([=[osfes_10_static_members.static_counter]=]  C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/osfes_umlcpp_10_static_members.exe [==[--gtest_filter=osfes_10_static_members.static_counter]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[osfes_10_static_members.static_counter]=]  PROPERTIES WORKING_DIRECTORY C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[osfes_10_static_members.get_my_number]=]  C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build/osfes_umlcpp_10_static_members.exe [==[--gtest_filter=osfes_10_static_members.get_my_number]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[osfes_10_static_members.get_my_number]=]  PROPERTIES WORKING_DIRECTORY C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_10_static_members/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  osfes_umlcpp_10_static_members_TESTS osfes_10_static_members.static_counter osfes_10_static_members.get_my_number)

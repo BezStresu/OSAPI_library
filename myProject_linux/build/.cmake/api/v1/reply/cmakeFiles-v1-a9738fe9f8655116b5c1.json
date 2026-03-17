@@ -1,0 +1,233 @@
+{
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/3.28.0/CMakeSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-Initialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/3.28.0/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/WindowsPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-GNU.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/3.28.0/CMakeRCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeRCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-windres.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-GNU-CXX-ABI.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"path" : "cunit/CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/3.28.0/CMakeCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Compiler/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-GNU-C-ABI.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CPack.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CPackComponent.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Templates/CPackConfig.cmake.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Templates/CPackConfig.cmake.in"
+		},
+		{
+			"path" : "osapi/CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/3.28.0/CMakeCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Compiler/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/Platform/Windows-GNU-C-ABI.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/cmake/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_linux/build",
+		"source" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_linux"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 0
+	}
+}

@@ -1,0 +1,101 @@
+{
+	"kind" : "toolchains",
+	"toolchains" : 
+	[
+		{
+			"compiler" : 
+			{
+				"implicit" : {},
+				"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/bin/gcc.exe"
+			},
+			"language" : "C"
+		},
+		{
+			"compiler" : 
+			{
+				"id" : "GNU",
+				"implicit" : 
+				{
+					"includeDirectories" : 
+					[
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/include/c++/13.2.0",
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/include/c++/13.2.0/x86_64-w64-mingw32",
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/include/c++/13.2.0/backward",
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/lib/gcc/x86_64-w64-mingw32/13.2.0/include",
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/include",
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/lib/gcc/x86_64-w64-mingw32/13.2.0/include-fixed",
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/x86_64-w64-mingw32/include"
+					],
+					"linkDirectories" : 
+					[
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/lib/gcc/x86_64-w64-mingw32/13.2.0",
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/lib/gcc",
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/x86_64-w64-mingw32/lib",
+						"C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/lib"
+					],
+					"linkFrameworkDirectories" : [],
+					"linkLibraries" : 
+					[
+						"stdc++",
+						"mingw32",
+						"gcc_s",
+						"gcc",
+						"moldname",
+						"mingwex",
+						"kernel32",
+						"pthread",
+						"advapi32",
+						"shell32",
+						"user32",
+						"kernel32",
+						"mingw32",
+						"gcc_s",
+						"gcc",
+						"moldname",
+						"mingwex",
+						"kernel32"
+					]
+				},
+				"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/bin/c++.exe",
+				"version" : "13.2.0"
+			},
+			"language" : "CXX",
+			"sourceFileExtensions" : 
+			[
+				"C",
+				"M",
+				"c++",
+				"cc",
+				"cpp",
+				"cxx",
+				"m",
+				"mm",
+				"mpp",
+				"CPP",
+				"ixx",
+				"cppm",
+				"ccm",
+				"cxxm",
+				"c++m"
+			]
+		},
+		{
+			"compiler" : 
+			{
+				"implicit" : {},
+				"path" : "C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/vscode-osfes/vscode-osfes/tools/clang/bin/windres.exe"
+			},
+			"language" : "RC",
+			"sourceFileExtensions" : 
+			[
+				"rc",
+				"RC"
+			]
+		}
+	],
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 0
+	}
+}

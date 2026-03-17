@@ -1,0 +1,3 @@
+C:/OSFES2025/412065/prime_numbers/build/CMakeFiles/prime_numbers.dir
+C:/OSFES2025/412065/prime_numbers/build/CMakeFiles/edit_cache.dir
+C:/OSFES2025/412065/prime_numbers/build/CMakeFiles/rebuild_cache.dir

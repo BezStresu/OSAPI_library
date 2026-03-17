@@ -1,0 +1,15 @@
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/CMakeFiles/myproject_windows.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/CMakeFiles/package.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/CMakeFiles/package_source.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/CMakeFiles/edit_cache.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/cunit/CMakeFiles/cunit.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/cunit/CMakeFiles/package.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/cunit/CMakeFiles/package_source.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/cunit/CMakeFiles/edit_cache.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/cunit/CMakeFiles/rebuild_cache.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/osapi/CMakeFiles/osapi.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/osapi/CMakeFiles/package.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/osapi/CMakeFiles/package_source.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/osapi/CMakeFiles/edit_cache.dir
+C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/myProject_windows/build/osapi/CMakeFiles/rebuild_cache.dir

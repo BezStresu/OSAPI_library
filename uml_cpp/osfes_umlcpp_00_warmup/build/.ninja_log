@@ -1,0 +1,13 @@
+# ninja log v5
+14	1053	7907353960586425	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	b9b2a3789df5a020
+4	1349	7907353963545630	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	18e1c53a137570ab
+0	1386	7907353963912545	CMakeFiles/osfes_umlcpp_00_warmup.dir/test/test.cpp.obj	9029931cf874a617
+9771	10018	7907354050240186	lib/libgmock.a	cb10beb0e8be6c32
+7	2589	7907353975908502	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	aad7f5c86db3d19f
+11	6785	7907354017795238	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	ec26c913849143fc
+6787	9770	7907354047742119	lib/libgtest.a	f11119111cfc52ae
+9777	9858	7907354048653195	lib/libgtest_main.a	c5b39266526f5196
+10018	10100	7907354051063736	lib/libgmock_main.a	66589591150cf558
+9859	11624	7907354066293817	osfes_umlcpp_00_warmup.exe	e8c75433a352aafc
+9859	11624	7907354066293817	osfes_umlcpp_00_warmup[1]_tests.cmake	e8c75433a352aafc
+9859	11624	7907354066293817	C:/Users/Jakub/Desktop/Studia/Sem9/OSFES/412065/uml_cpp/osfes_umlcpp_00_warmup/build/osfes_umlcpp_00_warmup[1]_tests.cmake	e8c75433a352aafc
